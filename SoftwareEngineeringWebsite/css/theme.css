@@ -1,0 +1,128 @@
+/* 暗色主题样式 */
+[data-theme="dark"] {
+    --bs-body-bg: #121212;
+    --bs-body-color: #e0e0e0;
+    --bs-card-bg: #1e1e1e;
+    --bs-light-bg: #2d2d2d;
+    --bs-border-color: #444;
+    --bs-heading-color: #ffffff;
+}
+
+[data-theme="dark"] .navbar {
+    background-color: #1e1e1e !important;
+}
+
+[data-theme="dark"] .card {
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+}
+
+[data-theme="dark"] .bg-light {
+    background-color: #1e1e1e !important;
+}
+
+[data-theme="dark"] .form-control {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #e0e0e0;
+}
+
+[data-theme="dark"] .form-control:focus {
+    background-color: #2d2d2d;
+    border-color: var(--primary-color);
+    color: #e0e0e0;
+}
+
+[data-theme="dark"] footer {
+    background: linear-gradient(135deg, #1e1e1e 0%, #0a0a0a 100%) !important;
+}
+
+[data-theme="dark"] .hero-section {
+    background: linear-gradient(135deg, #1a2a6c 0%, #2c3e50 100%) !important;
+}
+
+[data-theme="dark"] .career-item {
+    background-color: #2d2d2d;
+    border: 1px solid #444;
+    color: #e0e0e0;
+}
+
+[data-theme="dark"] .skill-bar {
+    background-color: #333;
+}
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3, 
+[data-theme="dark"] h4, [data-theme="dark"] h5 {
+    color: #ffffff;
+}
+
+/* 滚动条样式 - 暗色主题 */
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: #2d2d2d;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: #555;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+/* 主题切换按钮样式 */
+.theme-toggle {
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+/* 载入动画 */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* 技能条动画增强 */
+.skill-bar-fill {
+    position: relative;
+    overflow: hidden;
+}
+
+.skill-bar-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.3),
+        transparent
+    );
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* 响应式优化 */
+@media (max-width: 768px) {
+    .theme-toggle {
+        top: 80px; /* 为移动设备上的导航留出空间 */
+    }
+}

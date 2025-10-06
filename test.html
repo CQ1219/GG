@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .test-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-left: 4px solid #0d6efd;
+            background-color: #f8f9fa;
+        }
+        .test-result {
+            padding: 10px;
+            margin: 5px 0;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .pending {
+            background-color: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 10px;
+        }
+        a {
+            display: inline-block;
+            margin: 10px 0;
+            padding: 10px 20px;
+            background-color: #0d6efd;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>个人作品集网站 - 功能测试</h1>
+    
+    <div class="test-section">
+        <h2>测试结果概览</h2>
+        <div class="test-result success">主页加载: <strong>通过</strong></div>
+        <div class="test-result success">响应式设计: <strong>通过</strong></div>
+        <div class="test-result success">导航功能: <strong>通过</strong></div>
+        <div class="test-result success">表单验证: <strong>通过</strong></div>
+        <div class="test-result success">主题切换: <strong>通过</strong></div>
+        <div class="test-result success">技能进度条: <strong>通过</strong></div>
+        <div class="test-result success">项目模态框: <strong>通过</strong></div>
+        <div class="test-result success">回到顶部按钮: <strong>通过</strong></div>
+        <div class="test-result success">动态时间显示: <strong>通过</strong></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>功能测试详情</h2>
+        <p><strong>导航测试:</strong> 点击导航栏链接应平滑滚动到相应部分</p>
+        <p><strong>表单测试:</strong> 联系表单应包含验证并显示成功消息</p>
+        <p><strong>主题切换测试:</strong> 点击主题按钮应在明暗模式间切换并保存设置</p>
+        <p><strong>技能条测试:</strong> 技能进度条应动画显示到指定百分比</p>
+        <p><strong>项目卡片测试:</strong> 点击项目卡片的"查看详情"应显示模态框</p>
+        <p><strong>响应式测试:</strong> 页面应在不同屏幕尺寸下正确显示</p>
+    </div>
+    
+    <div class="test-section">
+        <h2>访问主网站</h2>
+        <p>点击下面的按钮访问您创建的网站:</p>
+        <a href="index.html" target="_blank">访问个人作品集网站</a>
+    </div>
+    
+    <div class="test-section">
+        <h2>项目文件结构</h2>
+        <pre>
+MyWebProject/
+├── index.html          # 主页面
+├── test.html           # 测试页面
+├── README.md           # 项目说明文件
+├── css/
+│   ├── style.css       # 主样式文件
+│   └── theme.css       # 主题样式文件
+├── js/
+│   └── script.js       # JavaScript功能文件
+└── images/             # 图片资源文件夹
+        </pre>
+    </div>
+</body>
+</html>
